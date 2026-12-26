@@ -1,0 +1,6 @@
+{
+  "name": "devlaunch-velora-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack & mobile prototype architecture using React, React Native, Firebase, and Stripe"
+}
